@@ -1,0 +1,14 @@
+B 0xd74b El final del fichero: BLOAD lo arranca, lleva a su sitio lo que se acaba de cargar y pone un parche al interprete.
+D 0xd74a 0xd74b sobra_antes Un byte que no se copia
+L 0xd74b sube_resto_b El resto de la base de datos, a 0x8000, y arranca el juego
+d74b donde ha cargado
+d74e donde va
+d751 cuanto
+d756 el parche
+d759 a 0xF975: es lo que llama la orden ANYKEY
+d75c siete bytes
+d761 a guarda_ranuras, en la cola del interprete
+L 0xd764 parche_de_anykey Se ejecuta en 0xF975: espera una tecla y borra la ventana
+d764 aqui tendria que decir 0xC83B: 0xC38B cae en medio de la rutina que dibuja lineas (d_line)
+d767 limpia_ventana
+D 0xd76b 0xd76c sobra Un byte de mas

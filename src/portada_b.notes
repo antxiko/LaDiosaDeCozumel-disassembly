@@ -1,0 +1,63 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0x8800 ===== LA PANTALLA DE CARGA =====
+B 0x8800 Viene como en el Spectrum, 6144 bytes de puntos y 768 de colores. Primero va a 0x4000, la direccion que tiene en el Spectrum, y desde alli se pasa a la
+B 0x8800 VRAM casilla a casilla, con las cuentas hechas sobre direcciones del Spectrum (0x4000 a 0x57FF los puntos, 0x5800 a 0x5AFF los colores).
+L 0x8800 ensena_portada
+L 0x8831 del_spectrum_al_msx Pasa BC bytes de HL a donde diga la direccion de Spectrum DE
+L 0x8852 una_casilla
+L 0x886f pasa_los_colores
+L 0x8880 un_color
+D 0x88ac 0x88b4 tintas_msx La tinta del MSX para cada color del Spectrum: 1, 4, 6, 13, 2, 7, 10 y 15. No distingue el brillo
+F 0x88ac 8
+D 0x88b4 0x88bc papeles_msx Los mismos, para el papel
+F 0x88b4 8
+D 0x88bc 0x8900 restos No se ha visto que lo use nadie: codigo de otro programa, que se quedo en la memoria al grabar
+F 0x88bc 16
+D 0x8900 0xa100 puntos Los puntos, en el orden del Spectrum
+F 0x8900 32
+D 0xa100 0xa400 colores Los colores del Spectrum, 32 por fila
+F 0xa100 32
+D 0xa400 0xa401 sobra Un byte de mas
+C 0x8801 toda la RAM (0xE03F)
+C 0x8806 la pantalla, con sus colores
+C 0x8809 el sitio que tiene en el Spectrum
+C 0x8811 los puntos
+C 0x881a a la VRAM
+C 0x881d los colores
+C 0x8826 a la VRAM
+C 0x8829 y la BIOS otra vez
+C 0x882b en las paginas 0 y 1
+C 0x8832 fuera de la pantalla
+C 0x8835 detras de los colores
+C 0x8838 de 0x5800 en adelante son colores
+C 0x883e el tercio
+C 0x8841 la columna, por ocho
+C 0x8849 la direccion de la VRAM
+C 0x884d la mitad baja
+C 0x8850 y la alta
+C 0x8853 ocho lineas
+C 0x8855 un byte de puntos
+C 0x8856 a la VRAM
+C 0x8858 la linea de abajo: en el Spectrum esta a 256 bytes
+C 0x885c no quedan mas
+C 0x8862 la casilla siguiente
+C 0x8866 el tercio siguiente esta a 0x800
+C 0x8869 los tres tercios?
+C 0x8871 las 768 casillas
+C 0x8874 por ocho: en el MSX hay un color por linea
+C 0x8877 la direccion, para escribir desde 0x2000
+C 0x8881 usa los otros registros
+C 0x8883 la tinta: los tres bits de abajo
+C 0x8888 su color del MSX
+C 0x888e el papel, tres bits mas arriba
+C 0x8896 el suyo
+C 0x889b juntos
+C 0x889c las ocho lineas de la casilla
+C 0x88a0 una espera para el VDP
+C 0x880f copia 6912 bytes
+C 0x8878 la direccion de la VRAM
+C 0x887d la direccion de la VRAM
+C 0x889e a la VRAM
+L 0x8855 una_casilla_1
+L 0x886d una_casilla_2
+L 0x889e un_color_1

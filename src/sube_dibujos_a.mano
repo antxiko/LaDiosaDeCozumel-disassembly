@@ -1,0 +1,7 @@
+B 0xb36a El final del fichero: BLOAD lo arranca, y lleva a su sitio lo que se acaba de cargar.
+D 0xb369 0xb36a sobra_antes Un byte que no se copia
+L 0xb36a sube_dibujos_a Casi todos los dibujos, de 0x8637 a 0xAFFF
+b36a los 1232 bytes de delante no se copian: son un trozo repetido de la base de datos
+b36d donde van
+b370 cuantos
+D 0xb376 0xb377 sobra Un byte de mas

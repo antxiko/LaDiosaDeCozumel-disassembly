@@ -1,0 +1,140 @@
+0xB000  # la cinta salta aqui
+0xD09C  # y antes, aqui
+0xB197  # tabla de ordenes 0xB775: AT
+0xB19E  # tabla de ordenes 0xB775: NOTAT
+0xB1A5  # tabla de ordenes 0xB775: ATGT
+0xB1AE  # tabla de ordenes 0xB775: ATLT
+0xB1B7  # tabla de ordenes 0xB775: PRESENT
+0xB1C3  # tabla de ordenes 0xB775: ABSENT
+0xB1CF  # tabla de ordenes 0xB775: WORN
+0xB1D6  # tabla de ordenes 0xB775: NOTWORN
+0xB1DD  # tabla de ordenes 0xB775: CARRIED
+0xB1E4  # tabla de ordenes 0xB775: NOTCARR
+0xB1EB  # tabla de ordenes 0xB775: CHANCE
+0xB1F3  # tabla de ordenes 0xB775: ZERO
+0xB1F9  # tabla de ordenes 0xB775: NOTZERO
+0xB202  # tabla de ordenes 0xB775: EQ
+0xB21F  # tabla de ordenes 0xB775: GT
+0xB22B  # tabla de ordenes 0xB775: LT
+0xB237  # tabla de ordenes 0xB775: ADJECT1
+0xB23F  # tabla de ordenes 0xB775: ADVERB
+0xBF0B  # tabla de ordenes 0xB775: SFX
+0xB3C7  # tabla de ordenes 0xB775: DESC
+0xB253  # tabla de ordenes 0xB775: QUIT
+0xB268  # tabla de ordenes 0xB775: END
+0xB28F  # tabla de ordenes 0xB775: DONE
+0xB297  # tabla de ordenes 0xB775: OK
+0xB29B  # tabla de ordenes 0xB775: ANYKEY
+0xBF94  # tabla de ordenes 0xB775: SAVE
+0xBFB5  # tabla de ordenes 0xB775: LOAD
+0xB47C  # tabla de ordenes 0xB775: DPRINT
+0xBE33  # tabla de ordenes 0xB775: DISPLAY
+0xB2A3  # tabla de ordenes 0xB775: CLS
+0xB2AB  # tabla de ordenes 0xB775: DROPALL
+0xB2C3  # tabla de ordenes 0xB775: AUTOG
+0xB329  # tabla de ordenes 0xB775: AUTOD
+0xB388  # tabla de ordenes 0xB775: AUTOW
+0xB351  # tabla de ordenes 0xB775: AUTOR
+0xB3B8  # tabla de ordenes 0xB775: PAUSE
+0xB73D  # tabla de ordenes 0xB775: SYNONYM
+0xB3C2  # tabla de ordenes 0xB775: GOTO
+0xB3D0  # tabla de ordenes 0xB775: MESSAGE
+0xB366  # tabla de ordenes 0xB775: REMOVE
+0xB2D4  # tabla de ordenes 0xB775: GET
+0xB32F  # tabla de ordenes 0xB775: DROP
+0xB394  # tabla de ordenes 0xB775: WEAR
+0xB3FB  # tabla de ordenes 0xB775: DESTROY
+0xB40B  # tabla de ordenes 0xB775: CREATE
+0xB417  # tabla de ordenes 0xB775: SWAP
+0xB4A4  # tabla de ordenes 0xB775: PLACE
+0xB42B  # tabla de ordenes 0xB775: SET
+0xB42F  # tabla de ordenes 0xB775: CLEAR
+0xB43A  # tabla de ordenes 0xB775: PLUS
+0xB444  # tabla de ordenes 0xB775: MINUS
+0xB45F  # tabla de ordenes 0xB775: LET
+0xB477  # tabla de ordenes 0xB775: NEWLINE
+0xB484  # tabla de ordenes 0xB775: PRINT
+0xB3DD  # tabla de ordenes 0xB775: SYSMESS
+0xB48A  # tabla de ordenes 0xB775: ISAT
+0xB750  # tabla de ordenes 0xB775: SETCO
+0xB756  # tabla de ordenes 0xB775: SPACE
+0xB75E  # tabla de ordenes 0xB775: HASAT
+0xB767  # tabla de ordenes 0xB775: HASNAT
+0xB504  # tabla de ordenes 0xB775: LISTOBJ
+0xBF03  # tabla de ordenes 0xB775: EXTERN
+0xBF5A  # tabla de ordenes 0xB775: RAMSAVE
+0xBF6A  # tabla de ordenes 0xB775: RAMLOAD
+0xBF14  # tabla de ordenes 0xB775: BEEP
+0xBF17  # tabla de ordenes 0xB775: PAPER
+0xBF1E  # tabla de ordenes 0xB775: INK
+0xBF38  # tabla de ordenes 0xB775: BORDER
+0xB244  # tabla de ordenes 0xB775: PREP
+0xB249  # tabla de ordenes 0xB775: NOUN2
+0xB24E  # tabla de ordenes 0xB775: ADJECT2
+0xB4F8  # tabla de ordenes 0xB775: ADD
+0xB4FE  # tabla de ordenes 0xB775: SUB
+0xB511  # tabla de ordenes 0xB775: PARSE
+0xB528  # tabla de ordenes 0xB775: LISTAT
+0xB536  # tabla de ordenes 0xB775: PROCESS
+0xB209  # tabla de ordenes 0xB775: SAME
+0xB3D4  # tabla de ordenes 0xB775: MES
+0xBEB4  # tabla de ordenes 0xB775: WINDOW
+0xB20E  # tabla de ordenes 0xB775: NOTEQ
+0xB215  # tabla de ordenes 0xB775: NOTSAME
+0xBE0F  # tabla de ordenes 0xB775: MODE
+0xBECC  # tabla de ordenes 0xB775: WINAT
+0xB578  # tabla de ordenes 0xB775: TIME
+0xBE1E  # tabla de ordenes 0xB775: PICTURE
+0xB5C9  # tabla de ordenes 0xB775: DOALL
+0xB582  # tabla de ordenes 0xB775: MOUSE
+0xB588  # tabla de ordenes 0xB775: GFX
+0xB497  # tabla de ordenes 0xB775: ISNOTAT
+0xB624  # tabla de ordenes 0xB775: WEIGH
+0xB64E  # tabla de ordenes 0xB775: PUTIN
+0xB69F  # tabla de ordenes 0xB775: TAKEOUT
+0xB5C2  # tabla de ordenes 0xB775: NEWTEXT
+0xB5A0  # tabla de ordenes 0xB775: ABILITY
+0xB632  # tabla de ordenes 0xB775: WEIGHT
+0xB639  # tabla de ordenes 0xB775: RANDOM
+0xB5AB  # tabla de ordenes 0xB775: INPUT
+0xBE59  # tabla de ordenes 0xB775: SAVEAT
+0xBE6D  # tabla de ordenes 0xB775: BACKAT
+0xBE91  # tabla de ordenes 0xB775: PRINTAT
+0xB6E1  # tabla de ordenes 0xB775: WHATO
+0xB770  # tabla de ordenes 0xB775: CALL, c120, c122, c124
+0xB4B1  # tabla de ordenes 0xB775: PUTO
+0xB700  # tabla de ordenes 0xB775: NOTDONE
+0xB643  # tabla de ordenes 0xB775: AUTOP
+0xB67C  # tabla de ordenes 0xB775: AUTOT
+0xB708  # tabla de ordenes 0xB775: MOVE
+0xBEE8  # tabla de ordenes 0xB775: WINSIZE
+0xB56E  # tabla de ordenes 0xB775: REDO
+0xBEBC  # tabla de ordenes 0xB775: CENTRE
+0xB282  # tabla de ordenes 0xB775: EXIT
+0xBF40  # tabla de ordenes 0xB775: INKEY
+0xB226  # tabla de ordenes 0xB775: BIGGER
+0xB21A  # tabla de ordenes 0xB775: SMALLER
+0xB71B  # tabla de ordenes 0xB775: ISDONE
+0xB725  # tabla de ordenes 0xB775: ISNDONE
+0xB72F  # tabla de ordenes 0xB775: SKIP
+0xB27B  # tabla de ordenes 0xB775: RESTART
+0xBE84  # tabla de ordenes 0xB775: TAB
+0xB4E2  # tabla de ordenes 0xB775: COPYOF
+0xB4C4  # tabla de ordenes 0xB775: COPYOO
+0xB4BA  # tabla de ordenes 0xB775: COPYFO
+0xB4E1  # tabla de ordenes 0xB775: COPYFF
+0xB44F  # tabla de ordenes 0xB775: COPYBF
+0xB6EB  # tabla de ordenes 0xB775: RESET
+0xC367  # tabla de dibujo 0xC357
+0xC378  # tabla de dibujo 0xC357
+0xC3C6  # tabla de dibujo 0xC357
+0xC460  # tabla de dibujo 0xC357
+0xC4B4  # tabla de dibujo 0xC357
+0xC53A  # tabla de dibujo 0xC357
+0xC54E  # tabla de dibujo 0xC357
+0xC575  # tabla de dibujo 0xC357
+0xC83B  # la llama lo que se copia a 0xF975 en la primera parte
+0xC38B  # y en la segunda
+0xCC34  # la pone 0xCBEA dentro de una llamada
+0xCC3C  # la pone 0xCBEA dentro de una llamada
+0xCC44  # la pone 0xCBEA dentro de una llamada

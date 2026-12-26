@@ -1,0 +1,159 @@
+{
+ "version": [
+  1,
+  21
+ ],
+ "blocks": [
+  {
+   "id": 53,
+   "head": "5453582e5249505045522020202020200f0000006d616b655453582076302e382e3562",
+   "info": "META TSX.RIPPER = makeTSX v0.8.5b"
+  },
+  {
+   "id": 53,
+   "head": "5453582e4c4f414420202020202020200900000052554e224341533a22",
+   "info": "META TSX.LOAD = RUN\"CAS:\""
+  },
+  {
+   "id": 53,
+   "head": "544f5345432e4e414d4520202020202044000000436f7a756d656c20283139393029284176656e74757261732041442c2044696e616d69632928536964652042295b215d5b52554e274341532d275d5b76302e382e35625d",
+   "info": "META TOSEC.NAME = Cozumel (1990)(Aventuras AD, Dinamic)(Side B)[!][RUN'CAS-'][v0.8.5b]"
+  },
+  {
+   "id": 50,
+   "head": "3d00090007436f7a756d656c010744696e616d6963020c4176656e747572617320414403043139393004026573050467616d65060007000806536964652042",
+   "info": "ARCHIVE 0x00=Cozumel | 0x01=Dinamic | 0x02=Aventuras AD | 0x03=1990 | 0x04=es | 0x05=game | 0x06= | 0x07= | 0x08=Side B"
+  },
+  {
+   "id": 75,
+   "head": "7704b60200786c05b6022454",
+   "info": "KCS  pause=1143ms pilot=30720x694T bit0=1388T bit1=694T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "eaeaeaeaeaeaeaeaeaea434f5a554d32"
+  },
+  {
+   "id": 75,
+   "head": "8114b702fe1d6e05b7022454",
+   "info": "KCS  pause=5249ms pilot=7678x695T bit0=1390T bit1=695T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "cargador"
+  },
+  {
+   "id": 75,
+   "head": "6404b70200786e05b7022454",
+   "info": "KCS  pause=1124ms pilot=30720x695T bit0=1390T bit1=695T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0312020202020"
+  },
+  {
+   "id": 75,
+   "head": "1b17b802fe1d7005b8022454",
+   "info": "KCS  pause=5915ms pilot=7678x696T bit0=1392T bit1=696T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    36864,
+    37024,
+    36864
+   ]
+  },
+  {
+   "id": 75,
+   "head": "6404b702fe776e05b7022454",
+   "info": "KCS  pause=1124ms pilot=30718x695T bit0=1390T bit1=695T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0322020202020"
+  },
+  {
+   "id": 75,
+   "head": "7718b802fe1d7005b8022454",
+   "info": "KCS  pause=6263ms pilot=7678x696T bit0=1392T bit1=696T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    34816,
+    41984,
+    34816
+   ]
+  },
+  {
+   "id": 75,
+   "head": "6704b802fe777005b8022454",
+   "info": "KCS  pause=1127ms pilot=30718x696T bit0=1392T bit1=696T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0332020202020"
+  },
+  {
+   "id": 75,
+   "head": "501eb302fe1d6605b3022454",
+   "info": "KCS  pause=7760ms pilot=7678x691T bit0=1382T bit1=691T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    34000,
+    50158,
+    50129
+   ]
+  },
+  {
+   "id": 75,
+   "head": "6904b902fe777205b9022454",
+   "info": "KCS  pause=1129ms pilot=30718x697T bit0=1394T bit1=697T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0342020202020"
+  },
+  {
+   "id": 75,
+   "head": "041db302ff1d6605b3022454",
+   "info": "KCS  pause=7428ms pilot=7679x691T bit0=1382T bit1=691T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    34000,
+    50414,
+    50385
+   ]
+  },
+  {
+   "id": 75,
+   "head": "6b04b902fe777205b9022454",
+   "info": "KCS  pause=1131ms pilot=30718x697T bit0=1394T bit1=697T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0352020202020"
+  },
+  {
+   "id": 75,
+   "head": "971bba02001e7405ba022454",
+   "info": "KCS  pause=7063ms pilot=7680x698T bit0=1396T bit1=698T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    34700,
+    45056,
+    34700
+   ]
+  },
+  {
+   "id": 75,
+   "head": "6a04ba02fe777405ba022454",
+   "info": "KCS  pause=1130ms pilot=30718x698T bit0=1396T bit1=698T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0362020202020"
+  },
+  {
+   "id": 75,
+   "head": "a617ba02fe1d7405ba022454",
+   "info": "KCS  pause=6054ms pilot=7678x698T bit0=1396T bit1=698T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    45056,
+    53419,
+    53404
+   ]
+  },
+  {
+   "id": 75,
+   "head": "6d04bb02fe777605bb022454",
+   "info": "KCS  pause=1133ms pilot=30718x699T bit0=1398T bit1=699T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0372020202020"
+  },
+  {
+   "id": 75,
+   "head": "0000ba02fe1d7405ba022454",
+   "info": "KCS  pause=0ms pilot=7678x698T bit0=1396T bit1=698T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    53424,
+    55147,
+    55115
+   ]
+  }
+ ]
+}

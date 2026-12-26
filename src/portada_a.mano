@@ -1,0 +1,55 @@
+B 0x8800 ===== LA PANTALLA DE CARGA =====
+B 0x8800 Viene como en el Spectrum, 6144 bytes de puntos y 768 de colores. Primero va a 0x4000, la direccion que tiene en el Spectrum, y desde alli se pasa a la
+B 0x8800 VRAM casilla a casilla, con las cuentas hechas sobre direcciones del Spectrum (0x4000 a 0x57FF los puntos, 0x5800 a 0x5AFF los colores).
+L 0x8800 ensena_portada
+8801 toda la RAM (0xE03F)
+8806 la pantalla, con sus colores
+8809 el sitio que tiene en el Spectrum
+8811 los puntos
+881a a la VRAM
+881d los colores
+8826 a la VRAM
+8829 y la BIOS otra vez
+882b en las paginas 0 y 1
+L 0x8831 del_spectrum_al_msx Pasa BC bytes de HL a donde diga la direccion de Spectrum DE
+8832 fuera de la pantalla
+8835 detras de los colores
+8838 de 0x5800 en adelante son colores
+883e el tercio
+8841 la columna, por ocho
+8849 la direccion de la VRAM
+884d la mitad baja
+8850 y la alta
+L 0x8852 una_casilla
+8853 ocho lineas
+8855 un byte de puntos
+8856 a la VRAM
+8858 la linea de abajo: en el Spectrum esta a 256 bytes
+885c no quedan mas
+8862 la casilla siguiente
+8866 el tercio siguiente esta a 0x800
+8869 los tres tercios?
+L 0x886f pasa_los_colores
+8871 las 768 casillas
+8874 por ocho: en el MSX hay un color por linea
+8877 la direccion, para escribir desde 0x2000
+L 0x8880 un_color
+8881 usa los otros registros
+8883 la tinta: los tres bits de abajo
+8888 su color del MSX
+888e el papel, tres bits mas arriba
+8896 el suyo
+889b juntos
+889c las ocho lineas de la casilla
+88a0 una espera para el VDP
+D 0x88ac 0x88b4 tintas_msx La tinta del MSX para cada color del Spectrum: 1, 4, 6, 13, 2, 7, 10 y 15. No distingue el brillo
+F 0x88ac 8
+D 0x88b4 0x88bc papeles_msx Los mismos, para el papel
+F 0x88b4 8
+D 0x88bc 0x8900 restos No se ha visto que lo use nadie: codigo de otro programa, que se quedo en la memoria al grabar
+F 0x88bc 16
+D 0x8900 0xa100 puntos Los puntos, en el orden del Spectrum
+F 0x8900 32
+D 0xa100 0xa400 colores Los colores del Spectrum, 32 por fila
+F 0xa100 32
+D 0xa400 0xa401 sobra Un byte de mas

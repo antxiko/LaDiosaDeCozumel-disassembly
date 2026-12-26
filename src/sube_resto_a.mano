@@ -1,0 +1,14 @@
+B 0xd581 El final del fichero: BLOAD lo arranca, lleva a su sitio lo que se acaba de cargar y pone un parche al interprete.
+D 0xd580 0xd581 sobra_antes Un byte que no se copia
+L 0xd581 sube_resto_a El resto de los dibujos, a 0x8167, y arranca el juego
+d581 donde ha cargado
+d584 donde va
+d587 cuanto
+d58c el parche
+d58f a 0xF975: es lo que llama la orden ANYKEY
+d592 siete bytes
+d597 a guarda_ranuras, en la cola del interprete
+L 0xd59a parche_de_anykey Se ejecuta en 0xF975: espera una tecla y borra la ventana
+d59a pulsa_una_tecla
+d59d limpia_ventana
+D 0xd5a1 0xd5a2 sobra Un byte de mas

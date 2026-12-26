@@ -1,0 +1,125 @@
+# direccion y que guarda; lo usa tools/anota.py en el interprete
+0102 la palabra vacia
+0103 cuantos objetos hay
+0104 cuantas localidades hay
+0105 cuantos mensajes hay
+0106 cuantos mensajes del sistema hay
+0107 cuantos procesos hay
+0108 los trozos de texto repetidos
+010a los procesos
+010c los nombres de los objetos
+010e las localidades
+0110 los mensajes
+0112 los mensajes del sistema
+0114 las conexiones
+0116 el vocabulario
+0118 donde empieza cada objeto
+011a el nombre de cada objeto
+011c el peso de cada objeto
+011e las clases de cada objeto
+aff1 la tabla de los dibujos
+aff3 las ventanas de los dibujos
+aff7 la letra
+aff9 los colores
+affd cuantos dibujos hay
+b008 las ranuras con la BIOS
+b009 las ranuras con toda la RAM
+b00d el fondo y la tinta
+b00e la tinta
+c831 el dibujo que ha llamado al primero
+c833 por donde va el dibujo
+c835 la escala del trozo
+c836 los signos del trozo
+c837 el punto donde se empieza a rellenar
+c839 la pila guardada
+cf04 la linea que escribe el jugador
+cf7d donde esta el cursor en la linea
+cf7f cuantas letras lleva
+cf80 los signos
+cf81 cuantos dibujos hay abiertos
+cf82 como se pinta
+cf83 el punto donde esta el lapiz
+cf85 el color y su mascara
+cf87 el borde de antes
+cf88 las dos casillas de la letra
+cf98 las cinco letras de la palabra
+cf9d el error
+cf9e la pila al arrancar
+cfa0 a donde volver si hay un error; 0, al principio
+cfa1 a donde volver si hay un error; 0, al principio
+cfa2 donde se mete o de donde se saca
+cfa3 el dibujo que ha preparado PICTURE
+cfa4 cuantos objetos van, uno dentro de otro
+cfa5 cuantas letras hay pendientes
+cfa6 la palabra pendiente
+cfce donde va la letra siguiente
+cfd0 la columna donde empieza la linea
+cfd1 la ventana de antes
+cfd2 por donde va la frase
+cfd4 donde empieza lo que va entre comillas
+cfd6 la pila del proceso
+cfd8 cuantos procesos hay abiertos
+cfd9 el proceso de ahora
+cfda donde estaba el error
+cfdc el objeto de DOALL; 0, no hay
+cfdd donde acaba la palabra
+cfdf las fichas de las ventanas
+d07f la semilla del azar
+d081 la ventana puesta
+d082 la ficha de la ventana puesta
+d084 el cursor guardado
+d086 los colores de la ventana
+d087 la fila de la VRAM
+d089 las lineas que quedan para el (mas...)
+d08a las casillas de ancho
+d08b las columnas de la ventana
+d08c las filas de la ventana
+d08d la primera fila
+d08e la primera columna
+d08f la columna del cursor
+d090 la fila del cursor
+d091 como escribe la ventana
+d095 la palabra vacia
+d096 la orden que se ejecuta
+d099 el estado de la frase
+d09b las marcas
+d09c cuantos objetos se llevan
+d0b8 la marca 29, los dibujos
+d0b9 la puntuacion
+d0ba los turnos
+d0bc el verbo
+d0bd el primer nombre
+d0be su adjetivo
+d0bf el adverbio
+d0c0 cuantos objetos caben
+d0c1 la localidad
+d0c3 la marca 40
+d0c4 la ventana donde se escribe
+d0c5 que mensaje pide la orden
+d0c6 la preposicion
+d0c7 el segundo nombre
+d0c8 su adjetivo
+d0c9 el pronombre
+d0ca su adjetivo
+d0cb el tiempo para escribir
+d0cc como se cuenta el tiempo
+d0cd el sitio del DOALL
+d0ce el ultimo objeto
+d0cf la fuerza
+d0d1 donde esta el objeto
+d0d3 si guarda cosas y si se puede poner
+d0d5 la marca 58: la mitad de sus clases
+d0d6 la marca 59: la otra mitad
+d0d7 la marca 60, la tecla
+d19b donde esta cada objeto
+d29b la partida guardada en la memoria
+d39b los objetos de esa partida
+d49b el byte de la pantalla
+d49c la trama
+d4a4 sitio de paso
+d6a4 la cabecera que se lee de la cinta
+d6a7 lo que ocupa el fichero
+d6a9 donde va
+d6ab su nombre
+e03f las ranuras con toda la RAM
+e040 las ranuras con la BIOS

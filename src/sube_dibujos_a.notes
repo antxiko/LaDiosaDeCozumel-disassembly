@@ -1,0 +1,9 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0xb36a El final del fichero: BLOAD lo arranca, y lleva a su sitio lo que se acaba de cargar.
+D 0xb369 0xb36a sobra_antes Un byte que no se copia
+L 0xb36a sube_dibujos_a Casi todos los dibujos, de 0x8637 a 0xAFFF
+D 0xb376 0xb377 sobra Un byte de mas
+C 0xb36a los 1232 bytes de delante no se copian: son un trozo repetido de la base de datos
+C 0xb36d donde van
+C 0xb370 cuantos
+C 0xb373 copia 10697 bytes
