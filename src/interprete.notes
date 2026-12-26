@@ -758,11 +758,10 @@ C 0xbe24 se guarda para DISPLAY
 C 0xbe2b el bit 7 de su ventana: tiene dibujo propio
 C 0xbe33 con dibujo
 C 0xbe3a sin el
-C 0xbe42 los apunta
+C 0xbe42 como escribe la ventana
 C 0xbe46 sin partir palabras
 C 0xbe4a el que ha preparado PICTURE
-C 0xbe4e sin partir palabras
-C 0xbe52 de fuera de las localidades
+C 0xbe52 como estaba
 C 0xbe65 donde esta el cursor
 C 0xbe85 la columna
 C 0xbe89 la fila de ahora
@@ -1407,6 +1406,7 @@ C 0xbe1b con un parametro
 C 0xbe28 los seis bytes de ventana del dibujo E
 C 0xbe30 no se cumple
 C 0xbe3f escribe la palabra que estaba esperando
+C 0xbe4e el dibujo E
 C 0xbe56 con un parametro
 C 0xbe5a escribe la palabra que estaba esperando
 C 0xbe5d la ventana: bit 0, letra alta; 1, sin (mas...); 3, cursor; 4, encima; 5, recien saltada; 6, palabras enteras; 7, linea llena

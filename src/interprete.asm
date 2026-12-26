@@ -2170,14 +2170,14 @@ o_display:		; Ensenia el dibujo preparado con PICTURE; con otro numero que no se
 o_display_1:
 	push bc			;be3e
 	call suelta_la_palabra		;be3f   ; escribe la palabra que estaba esperando
-	ld a,(0d091h)		;be42   ; los apunta
+	ld a,(0d091h)		;be42   ; como escribe la ventana
 	push af			;be45
 	res 6,(ix-00ah)		;be46   ; sin partir palabras
 	ld a,(0cfa3h)		;be4a   ; el que ha preparado PICTURE
 	ld e,a			;be4d
-	call pinta_dibujo		;be4e   ; sin partir palabras
+	call pinta_dibujo		;be4e   ; el dibujo E
 	pop af			;be51
-	ld (0d091h),a		;be52   ; de fuera de las localidades
+	ld (0d091h),a		;be52   ; como estaba
 	pop bc			;be55
 	jp orden_hecha		;be56   ; con un parametro
 o_saveat:

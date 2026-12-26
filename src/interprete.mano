@@ -601,11 +601,10 @@ be2b el bit 7 de su ventana: tiene dibujo propio
 L 0xbe33 o_display Ensenia el dibujo preparado con PICTURE; con otro numero que no sea 0, solo limpia su sitio
 be33 con dibujo
 be3a sin el
-be42 los apunta
+be42 como escribe la ventana
 be46 sin partir palabras
 be4a el que ha preparado PICTURE
-be4e sin partir palabras
-be52 de fuera de las localidades
+be52 como estaba
 L 0xbe59 o_saveat
 be65 donde esta el cursor
 L 0xbe6d o_backat
