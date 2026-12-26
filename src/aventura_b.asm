@@ -3469,53 +3469,53 @@ DATA_pesos:
 
 ; ===== LAS DIECISEIS CLASES DE CADA OBJETO, que pone el autor y mira HASAT (solo en la version 2) =====
 DATA_clases_de_objetos:
-; 0: la 3, la 14
-; 1: la 0, la 1, la 3, la 7, la 14
-; 3: la 14
-; 4: la 3, la 10, la 12, la 14
-; 5: la 3, la 7, la 10, la 12
-; 6: la 10, la 12
-; 7: la 7, la 10, la 14
-; 8: la 1, la 12
-; 9: la 12, la 13, la 14
-; 10: la 12, la 13, la 14
-; 11: la 1, la 7, la 14, la 15
-; 12: la 7, la 8, la 12, la 14
-; 13: la 7, la 8, la 12, la 14
-; 14: la 7, la 12, la 15
-; 15: la 1, la 12, la 14
-; 16: la 0, la 7, la 12, la 14
-; 17: la 0, la 7, la 12, la 14
-; 18: la 13, la 14
-; 19: la 0, la 7, la 14
-; 20: la 0, la 7
-; 21: la 1, la 14, la 15
-; 22: la 1, la 14
-; 23: la 0, la 7, la 14
-; 24: la 1, la 12
-; 25: la 1, la 15
-; 26: la 0, la 1, la 7, la 14
-; 27: la 3
-; 28: la 12, la 14
-; 29: la 0, la 14
-; 30: la 0, la 14
-; 31: la 0, la 14
-; 32: la 0, la 14
-; 33: la 0, la 14
-; 35: la 1
-; 36: la 0, la 7, la 14
-; 37: la 14
-; 38: la 13
-; 40: la 1, la 8, la 11
-; 41: la 0, la 1, la 7, la 14
-; 42: la 14
-; 43: la 7, la 14
-; 45: la 9, la 14
-; 46: la 1, la 2, la 9, la 14
-; 47: la 1, la 2, la 9
-; 48: la 1, la 2, la 9, la 14
-; 49: la 1, la 9, la 11, la 12, la 14
-; 50: la 9, la 14
+; 0: la 6, la 11
+; 1: la 6, la 8, la 9, la 11, la 15
+; 3: la 6
+; 4: la 2, la 4, la 6, la 11
+; 5: la 2, la 4, la 11, la 15
+; 6: la 2, la 4
+; 7: la 2, la 6, la 15
+; 8: la 4, la 9
+; 9: la 4, la 5, la 6
+; 10: la 4, la 5, la 6
+; 11: la 6, la 7, la 9, la 15
+; 12: la 0, la 4, la 6, la 15
+; 13: la 0, la 4, la 6, la 15
+; 14: la 4, la 7, la 15
+; 15: la 4, la 6, la 9
+; 16: la 4, la 6, la 8, la 15
+; 17: la 4, la 6, la 8, la 15
+; 18: la 5, la 6
+; 19: la 6, la 8, la 15
+; 20: la 8, la 15
+; 21: la 6, la 7, la 9
+; 22: la 6, la 9
+; 23: la 6, la 8, la 15
+; 24: la 4, la 9
+; 25: la 7, la 9
+; 26: la 6, la 8, la 9, la 15
+; 27: la 11
+; 28: la 4, la 6
+; 29: la 6, la 8
+; 30: la 6, la 8
+; 31: la 6, la 8
+; 32: la 6, la 8
+; 33: la 6, la 8
+; 35: la 9
+; 36: la 6, la 8, la 15
+; 37: la 6
+; 38: la 5
+; 40: la 0, la 3, la 9
+; 41: la 6, la 8, la 9, la 15
+; 42: la 6
+; 43: la 6, la 15
+; 45: la 1, la 6
+; 46: la 1, la 6, la 9, la 10
+; 47: la 1, la 9, la 10
+; 48: la 1, la 6, la 9, la 10
+; 49: la 1, la 3, la 4, la 6, la 9
+; 50: la 1, la 6
 	defb 040h,008h	; 6202
 	defb 040h,08bh	; 6204
 	defb 000h,000h	; 6206
