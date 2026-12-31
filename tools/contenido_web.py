@@ -103,4 +103,4 @@ PAGINAS = [[('THE-GAME.html',
 
 VIEJAS = {}
 
-LOGOTIPO = 'carga_a.png'
+LOGOTIPO = 'rotulo.png'
